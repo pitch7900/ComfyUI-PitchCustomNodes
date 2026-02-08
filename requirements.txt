@@ -1,0 +1,2 @@
+# No additional dependencies required
+# torch is provided by ComfyUI

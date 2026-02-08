@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+/venv
+*.code-workspace
+.history
+.vscode
+*.ckpt
+*.pth
+models

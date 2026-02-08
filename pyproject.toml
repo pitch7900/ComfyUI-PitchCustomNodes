@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-pitchcustomnodes"
+description = "Custom mask utility nodes for ComfyUI - mask fallback and mask area condition."
+version = "1.0.0"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/pitch7900/ComfyUI-PitchCustomNodes"
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "pitch7900"
+DisplayName = "ComfyUI-PitchCustomNodes"
+Icon = "https://avatars.githubusercontent.com/u/pitch7900"
