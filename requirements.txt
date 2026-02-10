@@ -1,2 +1,7 @@
 # No additional dependencies required
 # torch is provided by ComfyUI
+accelerate
+open_clip_torch
+huggingface_hub
+omegaconf
+einops
