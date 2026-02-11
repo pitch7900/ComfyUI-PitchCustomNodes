@@ -11,5 +11,5 @@ Repository = "https://github.com/pitch7900/ComfyUI-PitchCustomNodes"
 
 [tool.comfy]
 PublisherId = "pitch7900"
-DisplayName = "ComfyUI-PitchCustomNodes"
+DisplayName = "Pitch Mask Fallback"
 Icon = "https://avatars.githubusercontent.com/u/pitch7900"
